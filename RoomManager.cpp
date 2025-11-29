@@ -16,7 +16,7 @@ bool RoomManager::addRoom(const Room& room) {
 }
 
 Room* RoomManager::findRoom(int roomNumber) {
-    for (int i = 0; i < rooms_.size(); i++) {
+    for (size_t i = 0; i < rooms_.size(); i++) {
         if (rooms_[i].getRoomNumber() == roomNumber) {
             return &rooms_[i];
         }
@@ -26,7 +26,7 @@ Room* RoomManager::findRoom(int roomNumber) {
 
 vector<Room*> RoomManager::getAvailableRooms() {
     vector<Room*> available;
-    for (int i = 0; i < rooms_.size(); i++) {
+    for (size_t i = 0; i < rooms_.size(); i++) {
         if (!rooms_[i].isOccupied()) {
             available.push_back(&rooms_[i]);
         }

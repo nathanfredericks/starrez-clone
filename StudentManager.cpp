@@ -16,7 +16,7 @@ bool StudentManager::addStudent(const Student& student) {
 }
 
 Student* StudentManager::findStudent(int id) {
-    for (int i = 0; i < students_.size(); i++) {
+    for (size_t i = 0; i < students_.size(); i++) {
         if (students_[i].getId() == id) {
             return &students_[i];
         }

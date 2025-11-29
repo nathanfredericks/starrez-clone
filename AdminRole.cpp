@@ -29,7 +29,7 @@ bool AdminRole::handleChoice(int choice) {
     if (choice == 1) {
         const vector<Reservation>& allReservations = app->getReservationManager().getAllReservations();
         if (allReservations.size() > 0) {
-            for (int i = 0; i < allReservations.size(); i++) {
+            for (size_t i = 0; i < allReservations.size(); i++) {
                 cout << allReservations[i] << endl;
             }
         } else {
@@ -37,12 +37,12 @@ bool AdminRole::handleChoice(int choice) {
         }
     } else if (choice == 2) {
         const vector<Room>& allRooms = app->getRoomManager().getAllRooms();
-        for (int i = 0; i < allRooms.size(); i++) {
+        for (size_t i = 0; i < allRooms.size(); i++) {
             cout << allRooms[i] << endl;
         }
     } else if (choice == 3) {
         const vector<Student>& allStudents = app->getStudentManager().getAllStudents();
-        for (int i = 0; i < allStudents.size(); i++) {
+        for (size_t i = 0; i < allStudents.size(); i++) {
             cout << allStudents[i] << endl;
         }
     } else if (choice == 4) {
@@ -81,7 +81,7 @@ bool AdminRole::handleChoice(int choice) {
         int totalRooms = allRooms.size();
         int occupiedRooms = 0;
 
-        for (int i = 0; i < allRooms.size(); i++) {
+        for (size_t i = 0; i < allRooms.size(); i++) {
             if (allRooms[i].isOccupied()) {
                 occupiedRooms++;
             }

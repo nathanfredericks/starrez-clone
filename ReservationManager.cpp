@@ -7,7 +7,7 @@ void ReservationManager::createReservation(const Reservation& reservation) {
 }
 
 void ReservationManager::updateReservation(int studentId, int newRoomNumber) {
-    for (int i = 0; i < reservations_.size(); i++) {
+    for (size_t i = 0; i < reservations_.size(); i++) {
         if (reservations_[i].getStudentId() == studentId) {
             reservations_[i].setRoomNumber(newRoomNumber);
             return;
@@ -16,7 +16,7 @@ void ReservationManager::updateReservation(int studentId, int newRoomNumber) {
 }
 
 void ReservationManager::cancelReservation(int studentId) {
-    for (int i = 0; i < reservations_.size(); i++) {
+    for (size_t i = 0; i < reservations_.size(); i++) {
         if (reservations_[i].getStudentId() == studentId) {
             reservations_.erase(reservations_.begin() + i);
             return;
@@ -25,7 +25,7 @@ void ReservationManager::cancelReservation(int studentId) {
 }
 
 Reservation* ReservationManager::getReservationByStudent(int studentId) {
-    for (int i = 0; i < reservations_.size(); i++) {
+    for (size_t i = 0; i < reservations_.size(); i++) {
         if (reservations_[i].getStudentId() == studentId) {
             return &reservations_[i];
         }
@@ -38,7 +38,7 @@ const vector<Reservation>& ReservationManager::getAllReservations() const {
 }
 
 bool ReservationManager::hasReservation(int studentId) const {
-    for (int i = 0; i < reservations_.size(); i++) {
+    for (size_t i = 0; i < reservations_.size(); i++) {
         if (reservations_[i].getStudentId() == studentId) {
             return true;
         }
