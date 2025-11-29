@@ -7,7 +7,7 @@
 ## Setup
 1. **Clone and build:**
    ```bash
-   git clone git@github.com:nathanfredericks/starrez.git
+   git clone https://github.com/nathanfredericks/starrez.git
    cd starrez
    make
    ```
@@ -29,5 +29,3 @@ make
 make clean
 make
 ```
-
-[github.com/nathanfredericks/starrez](https://github.com/nathanfredericks/starrez)
